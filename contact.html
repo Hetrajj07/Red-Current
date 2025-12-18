@@ -3,8 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Get in touch with the Red Current team for product questions, partnerships, and support."
+  />
   <title>Contact | Red Current</title>
-  <link rel="stylesheet" href="assets/css/styles.css"/>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script defer src="assets/js/script.js"></script>
 </head>
 <body>
 
@@ -21,11 +26,12 @@
 <main class="container">
   <h2>Contact Us</h2>
 
-  <form class="contact-form">
-    <input type="text" placeholder="Your Name" required />
-    <input type="email" placeholder="Your Email" required />
-    <textarea placeholder="Message"></textarea>
-    <button type="submit">Send</button>
+  <form class="contact-form" id="contact-form">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" placeholder="Message" rows="4" required></textarea>
+    <button type="submit">Send Message</button>
+    <p class="form-status" id="form-status" aria-live="polite"></p>
   </form>
 </main>
 
