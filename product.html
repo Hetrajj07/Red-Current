@@ -1,58 +1,241 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="light" lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Explore Red Current’s line-up of bold, refreshing beverages made with natural ingredients."
-  />
-  <title>Products | Red Current</title>
-  <link rel="stylesheet" href="assets/css/styles.css" />
-  <script defer src="assets/js/script.js"></script>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Our Products | Red Current - Premium Collection</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#b11226",
+            "primary-light": "#d0162f",
+            "background-light": "#f8f8f5",
+            "background-dark": "#121212",
+          },
+          fontFamily: { "display": ["Spline Sans", "sans-serif"] },
+          borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    .product-frame {
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #fdfdfd;
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+    }
+    .product-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .group:hover .product-frame img {
+      transform: scale(1.1) rotate(2deg);
+    }
+  </style>
 </head>
-<body>
+<body class="bg-background-light dark:bg-background-dark font-display text-stone-900 dark:text-stone-50 overflow-x-hidden">
 
-<header class="header">
-  <div class="logo">Red Current</div>
-  <nav class="nav">
-    <a href="index.html">Home</a>
-    <a href="product.html" class="active">Products</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-</header>
-
-<main class="container">
-  <h2>Our Beverages</h2>
-
-  <div class="products">
-    <div class="card">
-      <h3>Lemon Spark</h3>
-      <p>Fresh lemon soda with natural fizz</p>
-      <p class="tagline">Citrusy, bright, and perfectly refreshing.</p>
-      <span class="pill">Low Sugar</span>
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 w-full bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md border-b border-stone-200 dark:border-stone-800">
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-10 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-4 text-stone-900 dark:text-white">
+        <div class="size-8 text-primary">
+          <span class="material-symbols-outlined !text-3xl">local_drink</span>
+        </div>
+        <h2 class="text-xl font-bold tracking-tight">Red Current</h2>
+      </div>
+      <nav class="hidden md:flex items-center gap-8">
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+        <a class="text-sm font-bold text-stone-900 dark:text-white border-b-2 border-primary" href="product.html">Products</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="about.html">About Us</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="contact.html">Contact</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <a href="contact.html" class="hidden md:flex h-10 px-6 cursor-pointer items-center justify-center rounded-full bg-primary hover:bg-primary-light transition-colors text-white text-sm font-bold tracking-wide shadow-sm">
+          Get a Quote
+        </a>
+        <button class="md:hidden p-2 text-stone-900 dark:text-white">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <div class="card">
-      <h3>Berry Rush</h3>
-      <p>Mixed berry energy drink</p>
-      <p class="tagline">Bold berry blend with a smooth finish.</p>
-      <span class="pill pill-accent">With Natural Caffeine</span>
+  <!-- Hero Section -->
+  <section class="relative w-full px-4 sm:px-10 py-6 md:py-10">
+    <div class="max-w-[1280px] mx-auto">
+      <div class="relative overflow-hidden rounded-xl md:rounded-[3rem] min-h-[400px] flex items-center justify-center bg-cover bg-center" style='background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url("assets/images & videos/Club Soda Label 2 Mockup.png");'>
+        <div class="relative z-10 flex flex-col gap-6 text-center max-w-3xl px-4">
+          <h1 class="text-white text-4xl md:text-6xl font-black leading-tight tracking-tight">Taste the Freshness in Every Sip</h1>
+          <p class="text-white/90 text-lg md:text-xl font-medium leading-relaxed max-w-2xl mx-auto">Explore our premium range of naturally flavored beverages designed to revitalize your day with 100% natural ingredients.</p>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="card">
-      <h3>Mango Boost</h3>
-      <p>Tropical mango refreshment</p>
-      <p class="tagline">Juicy tropical flavor for all-day sipping.</p>
-      <span class="pill">No Artificial Colors</span>
+  <!-- Product Grid -->
+  <section class="py-20 px-4 sm:px-10 max-w-[1280px] mx-auto">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <!-- Clear Lemon -->
+      <div class="group flex flex-col bg-white dark:bg-stone-900 rounded-3xl p-6 border border-stone-100 dark:border-stone-800 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="product-frame mb-6">
+          <img src="assets/images & videos/Clear Lemon Mockup.png" alt="Clear Lemon">
+        </div>
+        <h4 class="text-xl font-bold text-stone-900 dark:text-white mb-1">Clear Lemon</h4>
+        <p class="text-sm text-stone-500 mb-4">Pure Citrus Sparkle</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold text-lg text-primary">Rs. 10</span>
+          <button class="bg-primary hover:bg-primary-light text-white rounded-full p-2 transition-colors">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+      <!-- Cola -->
+      <div class="group flex flex-col bg-white dark:bg-stone-900 rounded-3xl p-6 border border-stone-100 dark:border-stone-800 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="product-frame mb-6">
+          <img src="assets/images & videos/Cola Mockup.png" alt="Classic Cola">
+        </div>
+        <h4 class="text-xl font-bold text-stone-900 dark:text-white mb-1">Classic Cola</h4>
+        <p class="text-sm text-stone-500 mb-4">Naturally Flavored</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold text-lg text-primary">Rs. 10</span>
+          <button class="bg-primary hover:bg-primary-light text-white rounded-full p-2 transition-colors">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+      <!-- Mango -->
+      <div class="group flex flex-col bg-white dark:bg-stone-900 rounded-3xl p-6 border border-stone-100 dark:border-stone-800 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="product-frame mb-6">
+          <img src="assets/images & videos/Mango Mockup.png" alt="Mango Magic">
+        </div>
+        <h4 class="text-xl font-bold text-stone-900 dark:text-white mb-1">Mango Magic</h4>
+        <p class="text-sm text-stone-500 mb-4">Tropical Indulgence</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold text-lg text-primary">Rs. 10</span>
+          <button class="bg-primary hover:bg-primary-light text-white rounded-full p-2 transition-colors">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+      <!-- Energy -->
+      <div class="group flex flex-col bg-white dark:bg-stone-900 rounded-3xl p-6 border border-stone-100 dark:border-stone-800 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="product-frame mb-6">
+          <img src="assets/images & videos/Energy Drinks Mockup.png" alt="Energy Boost">
+        </div>
+        <h4 class="text-xl font-bold text-stone-900 dark:text-white mb-1">Energy Boost</h4>
+        <p class="text-sm text-stone-500 mb-4">Natural Performance</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold text-lg text-primary">Rs. 20</span>
+          <button class="bg-primary hover:bg-primary-light text-white rounded-full p-2 transition-colors">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+      <!-- Jeera Masala -->
+      <div class="group flex flex-col bg-white dark:bg-stone-900 rounded-3xl p-6 border border-stone-100 dark:border-stone-800 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="product-frame mb-6">
+          <img src="assets/images & videos/Jeera Masala Mockup.png" alt="Jeera Masala">
+        </div>
+        <h4 class="text-xl font-bold text-stone-900 dark:text-white mb-1">Jeera Masala</h4>
+        <p class="text-sm text-stone-500 mb-4">Spiced Tradition</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold text-lg text-primary">Rs. 10</span>
+          <button class="bg-primary hover:bg-primary-light text-white rounded-full p-2 transition-colors">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+      <!-- Lime Lemon -->
+      <div class="group flex flex-col bg-white dark:bg-stone-900 rounded-3xl p-6 border border-stone-100 dark:border-stone-800 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="product-frame mb-6">
+          <img src="assets/images & videos/Lime Lemon Mockup.png" alt="Lime Lemon">
+        </div>
+        <h4 class="text-xl font-bold text-stone-900 dark:text-white mb-1">Lime Lemon</h4>
+        <p class="text-sm text-stone-500 mb-4">Zesty Refreshment</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold text-lg text-primary">Rs. 10</span>
+          <button class="bg-primary hover:bg-primary-light text-white rounded-full p-2 transition-colors">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+      <!-- Orange -->
+      <div class="group flex flex-col bg-white dark:bg-stone-900 rounded-3xl p-6 border border-stone-100 dark:border-stone-800 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="product-frame mb-6">
+          <img src="assets/images & videos/Orange Mockup.png" alt="Orange Zest">
+        </div>
+        <h4 class="text-xl font-bold text-stone-900 dark:text-white mb-1">Orange Zest</h4>
+        <p class="text-sm text-stone-500 mb-4">Sun-ripened Goodness</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold text-lg text-primary">Rs. 10</span>
+          <button class="bg-primary hover:bg-primary-light text-white rounded-full p-2 transition-colors">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+      <!-- Pineapple -->
+      <div class="group flex flex-col bg-white dark:bg-stone-900 rounded-3xl p-6 border border-stone-100 dark:border-stone-800 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="product-frame mb-6">
+          <img src="assets/images & videos/Pine Apple Mockup.png" alt="Pineapple Punch">
+        </div>
+        <h4 class="text-xl font-bold text-stone-900 dark:text-white mb-1">Pineapple Punch</h4>
+        <p class="text-sm text-stone-500 mb-4">Exotic Tropical breeze</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold text-lg text-primary">Rs. 10</span>
+          <button class="bg-primary hover:bg-primary-light text-white rounded-full p-2 transition-colors">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
     </div>
-  </div>
-</main>
+  </section>
 
-<footer class="footer">
-  <p>© 2025 Red Current</p>
-</footer>
+  <!-- Distributor Banner -->
+  <section class="w-full bg-primary py-16 px-4 mt-20">
+    <div class="max-w-4xl mx-auto text-center flex flex-col items-center gap-6">
+      <h2 class="text-4xl md:text-5xl font-black text-white leading-tight">Partner With Red Current</h2>
+      <p class="text-lg md:text-xl text-white/90 font-medium">Join our growing network of distributors. Get exclusive bulk pricing and priority delivery.</p>
+      <a href="contact.html" class="h-14 px-10 flex items-center justify-center rounded-full bg-stone-900 text-white text-lg font-bold shadow-xl hover:scale-105 transition-transform">Become a Distributor</a>
+    </div>
+  </section>
 
+  <!-- Footer -->
+  <footer class="bg-stone-100 dark:bg-stone-900 pt-16 pb-8 px-4 sm:px-10 border-t border-stone-200 dark:border-stone-800">
+    <div class="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-2 text-stone-900 dark:text-white">
+          <span class="material-symbols-outlined !text-3xl text-primary">local_drink</span>
+          <h3 class="text-xl font-bold">Red Current</h3>
+        </div>
+        <p class="text-stone-500 dark:text-stone-400 text-sm leading-relaxed">Crafting nature's finest ingredients into beverages that refresh your body and soul.</p>
+      </div>
+      <div>
+        <h4 class="text-stone-900 dark:text-white font-bold text-lg mb-4">Explore</h4>
+        <ul class="flex flex-col gap-2 text-sm text-stone-500 dark:text-stone-400">
+          <li><a class="hover:text-primary transition-colors" href="index.html">Home</a></li>
+          <li><a class="hover:text-primary transition-colors" href="about.html">Our Story</a></li>
+          <li><a class="hover:text-primary transition-colors" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-[1280px] mx-auto border-t border-stone-200 dark:border-stone-800 pt-8 flex justify-between items-center text-xs text-stone-400">
+      <p>© 2025 Red Current Inc. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>

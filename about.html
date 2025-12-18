@@ -1,66 +1,136 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="light" lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Learn about Red Current’s mission to create bold, natural beverages with a focus on sustainability."
-  />
-  <title>About | Red Current</title>
-  <link rel="stylesheet" href="assets/css/styles.css" />
-  <script defer src="assets/js/script.js"></script>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>About Us | Red Current - Premium Natural Beverages</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#b11226",
+            "primary-light": "#d0162f",
+            "background-light": "#f8f8f5",
+            "background-dark": "#121212",
+          },
+          fontFamily: { "display": ["Spline Sans", "sans-serif"] },
+          borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
 </head>
-<body>
+<body class="bg-background-light dark:bg-background-dark text-stone-900 dark:text-stone-50 font-display antialiased overflow-x-hidden">
 
-<header class="header">
-  <div class="logo">Red Current</div>
-  <nav class="nav">
-    <a href="index.html">Home</a>
-    <a href="product.html">Products</a>
-    <a href="about.html" class="active">About</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-</header>
-
-<main class="container">
-  <h2>About Red Current</h2>
-  <p>
-    Red Current is a modern beverage brand focused on clean ingredients,
-    bold flavors, and sustainable production. We believe that what you drink
-    should taste great and feel good, without artificial colors, flavors,
-    or preservatives.
-  </p>
-  <p>
-    From sourcing real fruit extracts to using recyclable, eco-conscious
-    packaging, every part of our process is designed with both taste and
-    the planet in mind.
-  </p>
-
-  <section class="grid two-column about-grid">
-    <div>
-      <h3>Our Values</h3>
-      <ul class="checklist">
-        <li>Clean, transparent ingredients</li>
-        <li>Sustainable sourcing and packaging</li>
-        <li>Bold, memorable flavor profiles</li>
-        <li>Community and environmental impact</li>
-      </ul>
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 w-full backdrop-blur-md bg-background-light/90 dark:bg-background-dark/90 border-b border-stone-200 dark:border-white/10">
+    <div class="px-4 lg:px-40 flex justify-center py-2">
+      <div class="flex items-center justify-between w-full max-w-[1280px] h-16">
+        <div class="flex items-center gap-4 text-stone-900 dark:text-white">
+          <div class="size-8 text-primary"><span class="material-symbols-outlined text-3xl">local_drink</span></div>
+          <h2 class="text-xl font-bold leading-tight tracking-tight">Red Current</h2>
+        </div>
+        <nav class="hidden lg:flex items-center gap-8">
+          <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+          <a class="text-sm font-medium hover:text-primary transition-colors" href="product.html">Products</a>
+          <a class="text-sm font-bold border-b-2 border-primary" href="about.html">About Us</a>
+          <a class="text-sm font-medium hover:text-primary transition-colors" href="contact.html">Contact</a>
+          <a href="product.html" class="flex items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold hover:bg-primary-light transition-all shadow-lg shadow-primary/20">Shop Now</a>
+        </nav>
+      </div>
     </div>
-    <div>
-      <h3>How We Brew Freshness</h3>
-      <p>
-        Every batch of Red Current is carefully crafted in small runs for
-        consistent quality. We gently carbonate, naturally sweeten, and
-        cold-fill to lock in flavor and freshness.
-      </p>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative w-full overflow-hidden">
+    <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/10 to-transparent pointer-events-none"></div>
+    <div class="px-4 lg:px-40 py-12 lg:py-20 flex justify-center">
+      <div class="max-w-[1280px] w-full">
+        <div class="flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-20">
+          <div class="flex flex-col gap-6 lg:w-1/2 items-start text-left z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-primary"></span> Established 2015
+            </div>
+            <h1 class="text-5xl lg:text-7xl font-black leading-[0.95] tracking-tighter">Sipping on <br/><span class="text-primary">Sunshine.</span></h1>
+            <p class="text-lg lg:text-xl font-normal leading-relaxed text-gray-600 dark:text-gray-300 max-w-md">Bottling the feeling of a perfect day with 100% natural ingredients and zest. No preservatives, just pure joy.</p>
+          </div>
+          <div class="w-full lg:w-1/2 relative group">
+            <div class="relative w-full aspect-square lg:aspect-[4/5] flex items-center justify-center overflow-hidden rounded-[2.5rem] rotate-2 transition-transform duration-500 hover:rotate-0 shadow-2xl bg-white p-12">
+              <img src="assets/images & videos/Club Soda Label 2 Mockup.png" alt="Red Current Story" class="w-full h-full object-contain">
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
-</main>
 
-<footer class="footer">
-  <p>© 2025 Red Current</p>
-</footer>
+  <!-- Mission -->
+  <section class="py-20 bg-stone-900 text-white">
+    <div class="px-4 lg:px-40 flex justify-center text-center">
+      <div class="max-w-4xl">
+        <span class="material-symbols-outlined text-6xl text-primary mb-6">format_quote</span>
+        <h2 class="text-3xl md:text-5xl font-bold leading-tight tracking-tight">
+          "We believe that a drink isn't just liquid in a bottle. It's a catalyst for connection, a spark of energy, and a moment of pure refreshment in a busy world."
+        </h2>
+      </div>
+    </div>
+  </section>
 
+  <!-- Process -->
+  <section class="py-20 lg:py-32 bg-background-light dark:bg-background-dark">
+    <div class="px-4 lg:px-40 flex justify-center">
+      <div class="max-w-[1280px] w-full flex flex-col gap-16">
+        <div class="flex flex-col md:flex-row justify-between items-end gap-6">
+          <div class="max-w-2xl">
+            <h2 class="text-primary text-sm font-bold uppercase tracking-widest mb-2">Our Process</h2>
+            <h3 class="text-4xl md:text-5xl font-black tracking-tight text-stone-900 dark:text-white">From Farm to Fizz</h3>
+          </div>
+          <p class="text-gray-600 dark:text-gray-300 max-w-md text-base leading-relaxed">We believe in transparency and quality at every step of the process, ensuring the freshest taste in every sip.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="group p-8 rounded-[2rem] bg-white dark:bg-stone-900 border border-gray-100 dark:border-stone-800 shadow-sm hover:shadow-xl hover:shadow-primary/10 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-red-50 dark:bg-stone-800 flex items-center justify-center mb-6 group-hover:bg-primary transition-all duration-300">
+              <span class="material-symbols-outlined text-3xl text-primary group-hover:text-white">agriculture</span>
+            </div>
+            <h4 class="text-xl font-bold mb-3">Ethical Sourcing</h4>
+            <p class="text-gray-500 dark:text-gray-400 leading-relaxed">We partner directly with farmers who share our values for sustainable agriculture, ensuring top-tier produce.</p>
+          </div>
+          <div class="group p-8 rounded-[2rem] bg-white dark:bg-stone-900 border border-gray-100 dark:border-stone-800 shadow-sm hover:shadow-xl hover:shadow-primary/10 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-red-50 dark:bg-stone-800 flex items-center justify-center mb-6 group-hover:bg-primary transition-all duration-300">
+              <span class="material-symbols-outlined text-3xl text-primary group-hover:text-white">science</span>
+            </div>
+            <h4 class="text-xl font-bold mb-3">Brewing Mastery</h4>
+            <p class="text-gray-500 dark:text-gray-400 leading-relaxed">Our master brewers carefully craft each batch in small quantities to maintain the perfect flavor balance.</p>
+          </div>
+          <div class="group p-8 rounded-[2rem] bg-white dark:bg-stone-900 border border-gray-100 dark:border-stone-800 shadow-sm hover:shadow-xl hover:shadow-primary/10 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-red-50 dark:bg-stone-800 flex items-center justify-center mb-6 group-hover:bg-primary transition-all duration-300">
+              <span class="material-symbols-outlined text-3xl text-primary group-hover:text-white">recycling</span>
+            </div>
+            <h4 class="text-xl font-bold mb-3">Eco Packaging</h4>
+            <p class="text-gray-500 dark:text-gray-400 leading-relaxed">We use 100% recyclable materials. Our packaging is designed to leave zero trace on the planet we love.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-background-light dark:bg-background-dark py-12 border-t border-gray-200 dark:border-stone-800">
+    <div class="px-4 lg:px-40 flex justify-center">
+      <div class="max-w-[1280px] w-full flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="flex items-center gap-2 text-stone-900 dark:text-white">
+          <span class="material-symbols-outlined">local_drink</span>
+          <span class="font-bold text-lg">Red Current</span>
+        </div>
+        <p class="text-sm text-gray-400">© 2025 Red Current Company. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,43 +1,138 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="light" lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Get in touch with the Red Current team for product questions, partnerships, and support."
-  />
-  <title>Contact | Red Current</title>
-  <link rel="stylesheet" href="assets/css/styles.css" />
-  <script defer src="assets/js/script.js"></script>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Contact Us | Red Current - Premium Natural Beverages</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#b11226",
+            "primary-light": "#d0162f",
+            "background-light": "#f8f8f5",
+            "background-dark": "#121212",
+          },
+          fontFamily: { "display": ["Spline Sans", "sans-serif"] },
+          borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
 </head>
-<body>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main antialiased selection:bg-primary selection:text-white overflow-x-hidden">
 
-<header class="header">
-  <div class="logo">Red Current</div>
-  <nav class="nav">
-    <a href="index.html">Home</a>
-    <a href="product.html">Products</a>
-    <a href="about.html">About</a>
-    <a href="contact.html" class="active">Contact</a>
-  </nav>
-</header>
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 w-full bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-200 dark:border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <div class="flex items-center gap-3">
+          <div class="size-8 text-primary bg-stone-900 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px] text-primary">local_drink</span>
+          </div>
+          <h2 class="text-stone-900 dark:text-white text-xl font-bold tracking-tight">Red Current</h2>
+        </div>
+        <nav class="hidden md:flex items-center gap-8">
+          <a class="text-sm font-medium hover:text-primary transition-colors text-stone-900 dark:text-gray-200" href="index.html">Home</a>
+          <a class="text-sm font-medium hover:text-primary transition-colors text-stone-900 dark:text-gray-200" href="product.html">Our Drinks</a>
+          <a class="text-sm font-medium hover:text-primary transition-colors text-stone-900 dark:text-gray-200" href="about.html">About Us</a>
+          <a class="text-sm font-bold text-primary" href="contact.html">Contact</a>
+        </nav>
+        <div class="hidden md:flex">
+          <a href="product.html" class="bg-primary hover:bg-primary-light text-white text-sm font-bold py-2.5 px-6 rounded-full transition-transform active:scale-95 shadow-sm">Get a Quote</a>
+        </div>
+      </div>
+    </div>
+  </header>
 
-<main class="container">
-  <h2>Contact Us</h2>
+  <!-- Hero -->
+  <section class="relative w-full">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10">
+      <div class="relative overflow-hidden rounded-[2rem] md:rounded-[3rem] min-h-[400px] flex items-center justify-center text-center p-8 bg-cover bg-center" style='background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url("assets/images & videos/Soda Mockup.png");'>
+        <div class="relative z-10 max-w-3xl flex flex-col gap-6 items-center">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/10">
+            <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+            <span class="text-white text-xs font-bold uppercase tracking-wider text-white">We're Online</span>
+          </div>
+          <h1 class="text-white text-5xl md:text-7xl font-black leading-[0.9] tracking-tighter drop-shadow-sm">Thirsty for Answers?<br/><span class="text-primary">Let's Talk.</span></h1>
+          <p class="text-gray-100 text-lg md:text-xl font-medium max-w-xl leading-relaxed">Whether you're a fan, a future partner, or just curious about our brew process, our team is ready to pour out the details.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <form class="contact-form" id="contact-form">
-    <input type="text" name="name" placeholder="Your Name" required />
-    <input type="email" name="email" placeholder="Your Email" required />
-    <textarea name="message" placeholder="Message" rows="4" required></textarea>
-    <button type="submit">Send Message</button>
-    <p class="form-status" id="form-status" aria-live="polite"></p>
-  </form>
-</main>
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16">
+      <!-- Form -->
+      <div class="lg:col-span-7 flex flex-col gap-8 order-2 lg:order-1">
+        <div class="bg-white dark:bg-stone-900 p-6 md:p-10 rounded-3xl border border-gray-100 dark:border-stone-800 shadow-sm">
+          <div class="mb-8">
+            <h2 class="text-stone-900 dark:text-white text-3xl font-bold tracking-tight mb-2">Send us a message</h2>
+            <p class="text-stone-500 dark:text-stone-400">Fill out the form below and we'll get back to you within 24 hours.</p>
+          </div>
+          <form action="#" class="flex flex-col gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <label class="flex flex-col gap-2">
+                <span class="text-stone-900 dark:text-gray-200 text-sm font-bold uppercase tracking-wider">Name</span>
+                <input class="w-full rounded-xl border border-gray-100 bg-gray-50 dark:bg-stone-800 dark:border-stone-700 dark:text-white h-14 px-4 focus:border-primary focus:ring-1 focus:ring-primary transition-colors" placeholder="Jane Doe" type="text"/>
+              </label>
+              <label class="flex flex-col gap-2">
+                <span class="text-stone-900 dark:text-gray-200 text-sm font-bold uppercase tracking-wider">Email Address</span>
+                <input class="w-full rounded-xl border border-gray-100 bg-gray-50 dark:bg-stone-800 dark:border-stone-700 dark:text-white h-14 px-4 focus:border-primary focus:ring-1 focus:ring-primary transition-colors" placeholder="jane@example.com" type="email"/>
+              </label>
+            </div>
+            <label class="flex flex-col gap-2">
+              <span class="text-stone-900 dark:text-gray-200 text-sm font-bold uppercase tracking-wider">Message</span>
+              <textarea class="w-full rounded-xl border border-gray-100 bg-gray-50 dark:bg-stone-800 dark:border-stone-700 dark:text-white min-h-[160px] p-4 focus:border-primary focus:ring-1 focus:ring-primary transition-colors resize-y" placeholder="How can we help you stay fresh?"></textarea>
+            </label>
+            <div class="pt-2">
+              <button class="w-full md:w-auto min-w-[160px] bg-primary hover:bg-primary-light text-white text-base font-bold h-14 px-8 rounded-full transition-all active:scale-95 shadow-sm flex items-center justify-center gap-2" type="button">
+                <span>Send Message</span>
+                <span class="material-symbols-outlined">send</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <!-- Info -->
+      <div class="lg:col-span-5 flex flex-col gap-8 order-1 lg:order-2">
+        <div class="flex flex-col gap-6">
+          <h3 class="text-stone-900 dark:text-white text-xl font-bold">Contact Information</h3>
+          <div class="flex items-start gap-4 p-4 rounded-2xl hover:bg-white dark:hover:bg-stone-900 transition-colors border border-transparent hover:border-gray-100 dark:hover:border-stone-800">
+            <div class="flex-shrink-0 size-12 rounded-full bg-red-50 dark:bg-stone-800 flex items-center justify-center text-primary"><span class="material-symbols-outlined">storefront</span></div>
+            <div>
+              <p class="text-sm font-bold text-primary uppercase mb-1">Headquarters</p>
+              <p class="text-stone-900 dark:text-white font-medium">123 Beverage Avenue, Suite 400, Fresh City, FC 45678</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4 p-4 rounded-2xl hover:bg-white dark:hover:bg-stone-900 transition-colors border border-transparent hover:border-gray-100 dark:hover:border-stone-800">
+            <div class="flex-shrink-0 size-12 rounded-full bg-red-50 dark:bg-stone-800 flex items-center justify-center text-primary"><span class="material-symbols-outlined">mail</span></div>
+            <div>
+              <p class="text-sm font-bold text-primary uppercase mb-1">Email Us</p>
+              <a class="text-stone-900 dark:text-white font-medium hover:underline block" href="mailto:hello@redcurrent.com">hello@redcurrent.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
 
-<footer class="footer">
-  <p>© 2025 Red Current</p>
-</footer>
-
+  <!-- Footer -->
+  <footer class="bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-stone-800 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="flex items-center gap-3">
+        <div class="size-6 text-primary bg-stone-900 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-[14px] text-primary">local_drink</span></div>
+        <span class="text-stone-900 dark:text-white font-bold text-lg">Red Current</span>
+      </div>
+      <p class="text-sm text-gray-400">© 2025 Red Current Inc. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>

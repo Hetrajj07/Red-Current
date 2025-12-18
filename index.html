@@ -1,44 +1,328 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="light" lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Red Current crafts refreshing, naturally flavored beverages with clean ingredients and sustainable packaging."
-  />
-  <title>Red Current | Refresh Naturally</title>
-
-  <link rel="stylesheet" href="assets/css/styles.css" />
-  <script defer src="assets/js/script.js"></script>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Red Current | Refresh Naturally - Premium Natural Beverages</title>
+  <meta name="description" content="Red Current - Premium refreshing beverages and natural fruit-infused drinks. Refresh, Recharge, and Revitalize with our 100% natural extracts." />
+  
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#b11226", // Red Current Primary Red
+            "primary-light": "#d0162f",
+            "background-light": "#f8f8f5",
+            "background-dark": "#121212",
+            "text-light": "#1a1a1a",
+            "text-dark": "#fcfcf8",
+            "accent-red": "#b11226",
+          },
+          fontFamily: {
+            "display": ["Spline Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .hero-video-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      object-fit: cover;
+      object-position: center;
+    }
+    .product-img-frame {
+      aspect-ratio: 3 / 4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #fdfdfd;
+      border-radius: 1rem;
+      padding: 1.5rem;
+    }
+    .product-img-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .group:hover .product-img-frame img {
+      transform: scale(1.1) rotate(2deg);
+    }
+  </style>
 </head>
-<body>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark antialiased transition-colors duration-300">
 
-<header class="header">
-  <div class="logo">Red Current</div>
-  <nav class="nav">
-    <a href="index.html" class="active">Home</a>
-    <a href="product.html">Products</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
+  <!-- Top Navigation Bar -->
+  <nav class="sticky top-0 z-50 w-full backdrop-blur-md bg-background-light/80 dark:bg-background-dark/80 border-b border-gray-200 dark:border-white/10">
+    <div class="px-4 md:px-10 py-3 max-w-[1280px] mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="size-8 text-primary">
+          <span class="material-symbols-outlined !text-[32px]">local_drink</span>
+        </div>
+        <h2 class="text-xl font-bold tracking-tight text-text-light dark:text-text-dark">Red Current</h2>
+      </div>
+      <div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+        <div class="flex items-center gap-8">
+          <a class="text-sm font-medium hover:text-primary transition-colors text-text-light dark:text-text-dark" href="index.html">Home</a>
+          <a class="text-sm font-medium hover:text-primary transition-colors text-text-light dark:text-text-dark" href="product.html">Products</a>
+          <a class="text-sm font-medium hover:text-primary transition-colors text-text-light dark:text-text-dark" href="about.html">About</a>
+          <a class="text-sm font-medium hover:text-primary transition-colors text-text-light dark:text-text-dark" href="contact.html">Contact</a>
+        </div>
+        <a href="product.html" class="flex cursor-pointer items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold hover:bg-primary-light transition-colors shadow-lg shadow-primary/20">
+          Shop Now
+        </a>
+      </div>
+      <button class="md:hidden text-text-light dark:text-text-dark">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
   </nav>
-</header>
 
-<section class="hero">
-  <h1>Fresh Taste. Real Ingredients.</h1>
-  <p>Red Current delivers refreshing beverages made with natural extracts.</p>
-  <a href="product.html" class="btn">View Products</a>
-</section>
+  <!-- Hero Section -->
+  <header class="relative w-full overflow-hidden min-h-[80vh] flex items-center">
+    <video autoplay muted loop playsinline class="hero-video-bg">
+      <source src="assets/images & videos/WhatsApp Video 2025-12-16 at 21.43.42.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 bg-black/40 z-0"></div>
+    <div class="px-4 py-20 md:px-10 lg:px-20 max-w-[1280px] mx-auto relative z-10">
+      <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-20">
+        <div class="flex-1 flex flex-col gap-6 text-center lg:text-left">
+          <div class="inline-flex self-center lg:self-start items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20">
+            <span class="size-2 rounded-full bg-green-500 animate-pulse"></span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-white">Now Available Nationwide</span>
+          </div>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-black leading-tight tracking-[-0.03em] text-white">
+            Refreshing Taste,<br/>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-500">Pure Energy</span>
+          </h1>
+          <p class="text-base md:text-lg text-gray-200 max-w-xl mx-auto lg:mx-0 font-normal leading-relaxed">
+            Discover the burst of nature in every bottle. Sustainably sourced ingredients crafted for your well-being and vitality.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+            <a href="product.html" class="flex h-12 px-8 items-center justify-center rounded-full bg-primary text-white font-bold text-base hover:scale-105 transition-transform shadow-xl shadow-primary/30">
+              View Products
+            </a>
+            <a href="about.html" class="flex h-12 px-8 items-center justify-center rounded-full border border-white/40 backdrop-blur-sm text-white hover:bg-white/10 transition-colors font-medium">
+              Our Story
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
 
-<section class="features">
-  <div class="feature">100% Natural</div>
-  <div class="feature">No Preservatives</div>
-  <div class="feature">Eco Packaging</div>
-</section>
+  <!-- Social Proof Section -->
+  <section class="py-10 bg-white dark:bg-white/5 border-y border-gray-200 dark:border-white/10">
+    <div class="max-w-[1280px] mx-auto px-4 md:px-10 text-center">
+      <p class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-widest mb-6">As featured in</p>
+      <div class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+        <span class="text-xl font-black font-serif text-text-light dark:text-white">VOGUE</span>
+        <span class="text-xl font-bold font-sans text-text-light dark:text-white italic">HealthLine</span>
+        <span class="text-xl font-bold font-mono text-text-light dark:text-white">FORBES</span>
+        <span class="text-xl font-extrabold font-sans text-text-light dark:text-white">EATER</span>
+      </div>
+    </div>
+  </section>
 
-<footer class="footer">
-  <p>© 2025 Red Current. All rights reserved.</p>
-</footer>
+  <!-- Features Section -->
+  <section class="py-20 px-4 md:px-10 bg-background-light dark:bg-background-dark">
+    <div class="max-w-[1280px] mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-primary font-bold tracking-wider uppercase text-sm mb-2 block">Our Promise</span>
+        <h2 class="text-3xl md:text-5xl font-black text-text-light dark:text-text-dark mb-4">Why Choose Red Current?</h2>
+        <p class="text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">We believe in transparency and quality. Every bottle is packed with nature's goodness without any compromise.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="group p-8 rounded-[2rem] bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 hover:border-primary/50 transition-all hover:shadow-xl hover:shadow-primary/10">
+          <div class="size-14 rounded-full bg-red-50 dark:bg-red-900/30 text-primary flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-[32px]">eco</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-text-light dark:text-text-dark">100% Natural</h3>
+          <p class="text-gray-500 dark:text-gray-400 leading-relaxed">Pure ingredients directly from nature. No preservatives, no chemicals, just pure juice.</p>
+        </div>
+        <div class="group p-8 rounded-[2rem] bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 hover:border-primary/50 transition-all hover:shadow-xl hover:shadow-primary/10">
+          <div class="size-14 rounded-full bg-red-50 dark:bg-red-900/30 text-primary flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-[32px]">water_drop</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-text-light dark:text-text-dark">No Added Sugar</h3>
+          <p class="text-gray-500 dark:text-gray-400 leading-relaxed">Guilt-free refreshment with no artificial sweeteners. Sweetened only by the fruit itself.</p>
+        </div>
+        <div class="group p-8 rounded-[2rem] bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 hover:border-primary/50 transition-all hover:shadow-xl hover:shadow-primary/10">
+          <div class="size-14 rounded-full bg-red-50 dark:bg-red-900/30 text-primary flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-[32px]">recycling</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-text-light dark:text-text-dark">Sustainably Sourced</h3>
+          <p class="text-gray-500 dark:text-gray-400 leading-relaxed">Eco-friendly bottles and responsible farming practices to protect our planet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- Best Sellers Section -->
+  <section class="py-20 bg-white dark:bg-[#121212] relative overflow-hidden" id="products">
+    <div class="max-w-[1280px] mx-auto px-4 md:px-10 relative z-10">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+        <div>
+          <h2 class="text-3xl md:text-5xl font-black text-text-light dark:text-text-dark mb-2">Our Best Sellers</h2>
+          <p class="text-gray-600 dark:text-gray-400">Handpicked favorites loved by our community.</p>
+        </div>
+        <a class="group flex items-center gap-2 font-bold text-text-light dark:text-text-dark hover:text-primary transition-colors" href="product.html">
+          View all products
+          <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+        </a>
+      </div>
+      <div class="flex overflow-x-auto hide-scrollbar pb-8 -mx-4 px-4 md:mx-0 md:px-0 gap-6 snap-x snap-mandatory">
+        <!-- Mango -->
+        <div class="flex-none w-[280px] md:w-[320px] snap-center group">
+          <div class="flex flex-col h-full rounded-2xl bg-background-light dark:bg-white/5 border border-gray-200 dark:border-white/10 p-4 transition-transform hover:-translate-y-2 duration-300 shadow-sm hover:shadow-xl">
+            <div class="product-img-frame mb-4">
+              <img src="assets/images & videos/Mango Mockup.png" alt="Mango Magic">
+              <div class="absolute top-3 right-3 bg-white/90 dark:bg-black/60 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-text-light dark:text-text-dark">Rs. 10</div>
+            </div>
+            <div class="flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <h3 class="text-lg font-bold text-text-light dark:text-text-dark">Mango Magic</h3>
+                <p class="text-sm text-gray-500">Tropical Indulgence</p>
+              </div>
+              <button class="w-full py-3 rounded-full bg-white dark:bg-white/10 border border-gray-200 dark:border-white/20 hover:bg-primary hover:border-primary hover:text-white font-bold text-sm transition-all">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Cola -->
+        <div class="flex-none w-[280px] md:w-[320px] snap-center group">
+          <div class="flex flex-col h-full rounded-2xl bg-background-light dark:bg-white/5 border border-gray-200 dark:border-white/10 p-4 transition-transform hover:-translate-y-2 duration-300 shadow-sm hover:shadow-xl">
+            <div class="product-img-frame mb-4">
+              <img src="assets/images & videos/Cola Mockup.png" alt="Classic Cola">
+              <div class="absolute top-3 right-3 bg-white/90 dark:bg-black/60 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-text-light dark:text-text-dark">Rs. 10</div>
+              <div class="absolute top-3 left-3 bg-primary text-white px-3 py-1 rounded-full text-xs font-bold shadow-sm">Best Seller</div>
+            </div>
+            <div class="flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <h3 class="text-lg font-bold text-text-light dark:text-text-dark">Classic Cola</h3>
+                <p class="text-sm text-gray-500">Naturally Flavored</p>
+              </div>
+              <button class="w-full py-3 rounded-full bg-white dark:bg-white/10 border border-gray-200 dark:border-white/20 hover:bg-primary hover:border-primary hover:text-white font-bold text-sm transition-all">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Lime Lemon -->
+        <div class="flex-none w-[280px] md:w-[320px] snap-center group">
+          <div class="flex flex-col h-full rounded-2xl bg-background-light dark:bg-white/5 border border-gray-200 dark:border-white/10 p-4 transition-transform hover:-translate-y-2 duration-300 shadow-sm hover:shadow-xl">
+            <div class="product-img-frame mb-4">
+              <img src="assets/images & videos/Lime Lemon Mockup.png" alt="Lime Lemon">
+              <div class="absolute top-3 right-3 bg-white/90 dark:bg-black/60 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-text-light dark:text-text-dark">Rs. 10</div>
+            </div>
+            <div class="flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <h3 class="text-lg font-bold text-text-light dark:text-text-dark">Lime Lemon</h3>
+                <p class="text-sm text-gray-500">Zesty Refreshment</p>
+              </div>
+              <button class="w-full py-3 rounded-full bg-white dark:bg-white/10 border border-gray-200 dark:border-white/20 hover:bg-primary hover:border-primary hover:text-white font-bold text-sm transition-all">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Energy -->
+        <div class="flex-none w-[280px] md:w-[320px] snap-center group">
+          <div class="flex flex-col h-full rounded-2xl bg-background-light dark:bg-white/5 border border-gray-200 dark:border-white/10 p-4 transition-transform hover:-translate-y-2 duration-300 shadow-sm hover:shadow-xl">
+            <div class="product-img-frame mb-4">
+              <img src="assets/images & videos/Energy Drinks Mockup.png" alt="Energy Boost">
+              <div class="absolute top-3 right-3 bg-white/90 dark:bg-black/60 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-text-light dark:text-text-dark">Rs. 20</div>
+            </div>
+            <div class="flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <h3 class="text-lg font-bold text-text-light dark:text-text-dark">Energy Boost</h3>
+                <p class="text-sm text-gray-500">Natural Performance</p>
+              </div>
+              <button class="w-full py-3 rounded-full bg-white dark:bg-white/10 border border-gray-200 dark:border-white/20 hover:bg-primary hover:border-primary hover:text-white font-bold text-sm transition-all">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 px-4 md:px-10" id="contact">
+    <div class="max-w-[1280px] mx-auto rounded-[3rem] bg-black text-white overflow-hidden relative">
+      <div class="absolute inset-0 opacity-30">
+        <img src="assets/images & videos/Soda Mockup.png" alt="Background" class="w-full h-full object-cover mix-blend-overlay">
+      </div>
+      <div class="relative z-10 px-6 py-16 md:py-24 text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl md:text-5xl font-black mb-6 tracking-tight">Stay Fresh, Stay Updated</h2>
+        <p class="text-gray-300 mb-10 text-lg">Subscribe to our newsletter for exclusive flavors, health tips, and 15% off your first order.</p>
+        <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+          <input class="flex-1 rounded-full px-6 py-4 bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary focus:bg-white/20 backdrop-blur-sm transition-all" placeholder="Enter your email" required type="email"/>
+          <button class="bg-primary text-white font-bold px-8 py-4 rounded-full hover:bg-primary-light transition-colors shadow-lg shadow-primary/20 whitespace-nowrap" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-white/10 pt-16 pb-8">
+    <div class="max-w-[1280px] mx-auto px-4 md:px-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-2 text-text-light dark:text-text-dark">
+            <div class="size-6 text-primary"><span class="material-symbols-outlined">local_drink</span></div>
+            <h3 class="font-bold text-xl">Red Current</h3>
+          </div>
+          <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">Bringing the zest of nature to your doorstep. Refreshing, sustainable, and always delicious.</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-text-light dark:text-text-dark mb-6">Shop</h4>
+          <ul class="flex flex-col gap-3 text-sm text-gray-500 dark:text-gray-400">
+            <li><a class="hover:text-primary transition-colors" href="product.html">All Products</a></li>
+            <li><a class="hover:text-primary transition-colors" href="product.html">Best Sellers</a></li>
+            <li><a class="hover:text-primary transition-colors" href="product.html">Subscriptions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-text-light dark:text-text-dark mb-6">Company</h4>
+          <ul class="flex flex-col gap-3 text-sm text-gray-500 dark:text-gray-400">
+            <li><a class="hover:text-primary transition-colors" href="about.html">Our Story</a></li>
+            <li><a class="hover:text-primary transition-colors" href="about.html">Sustainability</a></li>
+            <li><a class="hover:text-primary transition-colors" href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-text-light dark:text-text-dark mb-6">Contact</h4>
+          <ul class="flex flex-col gap-4 text-sm text-gray-500 dark:text-gray-400">
+            <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary text-lg">location_on</span><span>123 Beverage Avenue, Fresh City, FC 45678</span></li>
+            <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary text-lg">mail</span><span>hello@redcurrent.com</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-200 dark:border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-400">
+        <p>© 2025 Red Current Inc. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+          <a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
